@@ -1,0 +1,386 @@
+
+Andrew Johnson
+10:17
+git@github.com:RobotX-Workshops/python-computer-vision.git
+
+Andrew Johnson
+11:04
+Audre-Lorde-Straße 74, 10997 Berlin, Germany
+
+Andrew Johnson
+11:15
+conda create --name my_env python=3.11
+
+Andrew Johnson
+11:18
+tccutil reset Camera
+
+Andrew Johnson
+11:31
+Stephan try this:
+https://www.youtube.com/watch?v=vDVYM9tCT6I&t=42
+Open Terminal.
+Type the following commands, pressing Return after each one. You'll be asked for your administrator password after the first command. You won't see any characters as you type it.
+sudo killall VDCAssistant
+sudo killall AppleCameraAssistant
+
+vimarsh joshi
+11:33
+=== Real-time Canny Edge Detection Demo ===
+[ WARN:0@0.033] global cap_v4l.cpp:914 open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[ERROR:0@0.037] global obsensor_uvc_stream_channel.cpp:163 getStreamChannelGroup Camera index out of range
+No webcam detected. Running static image test...
+=== Testing with Static Images ===
+[ WARN:0@0.807] global cap_v4l.cpp:914 open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[ERROR:0@0.810] global obsensor_uvc_stream_channel.cpp:163 getStreamChannelGroup Camera index out of range
+Error: Cannot open webcam
+Press any key to close the window...
+
+Andrew Johnson
+11:45
+brew install ffmpeg
+
+Andrew Johnson
+11:51
+ffmpeg -f avfoundation -list_devices true -i ""
+11:54
+ffmpeg version 8.0.1 Copyright (c) 2000-2025 the FFmpeg developers
+  built with Apple clang version 16.0.0 (clang-1600.0.26.6)
+  configuration: --prefix=/usr/local/Cellar/ffmpeg/8.0.1 --enable-shared --enable-pthreads --enable-version3 --cc=clang --host-cflags= --host-ldflags= --enable-ffplay --enable-gnutls --enable-gpl --enable-libaom --enable-libaribb24 --enable-libbluray --enable-libdav1d --enable-libharfbuzz --enable-libjxl --enable-libmp3lame --enable-libopus --enable-librav1e --enable-librist --enable-librubberband --enable-libsnappy --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libtesseract --enable-libtheora --enable-libvidstab --enable-libvmaf --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx264 --enable-libx265 --enable-libxml2 --enable-libxvid --enable-lzma --enable-libfontconfig --enable-libfreetype --enable-frei0r --enable-libass --enable-libopencore-amrnb --enable-libopencore-amrwb --enable-libopenjpeg --enable-libspeex --enable-libsoxr --enable-libzmq --enable-libzimg --disable-libjack --disable-indev=jack --enable-videotoolbox --enable-audiotoolbox
+  libavutil      60.  8.100 / 60.  8.100
+  libavcodec     62. 11.100 / 62. 11.100
+  libavformat    62.  3.100 / 62.  3.100
+  libavdevice    62.  1.100 / 62.  1.100
+  libavfilter    11.  4.100 / 11.  4.100
+  libswscale      9.  1.100 /  9.  1.100
+  libswresample   6.  1.100 /  6.  1.100
+2025-11-22 11:52:02.044 ffmpeg[50702:986038] WARNING: Add NSCameraUseContinuityCameraDeviceType to your Info.plist to use AVCaptureDeviceTypeContinuityCamera.
+[AVFoundation indev @ 0x7fcd33a05f40] AVFoundation video devices:
+[AVFoundation indev @ 0x7fcd33a05f40] [0] FaceTime HD-Kamera (integriert)
+[AVFoundation indev @ 0x7fcd33a05f40] [1] Capture screen 0
+[AVFoundation indev @ 0x7fcd33a05f40] AVFoundation audio devices:
+[AVFoundation indev @ 0x7fcd33a05f40] [0] MacBook Pro-Mikrofon
+[AVFoundation indev @ 0x7fcd33a05f40] [1] Microsoft Teams Audio
+[in#0 @ 0x7fcd33a05880] Error opening input: Input/output error
+Error opening input file .
+Error opening input files: Input/output error
+Bewegen Sie den Mauszeiger auf eine Nachricht, um sie anzupinnen
+keep
+
+Andrew Johnson
+11:56
+ffmpeg -ss 0.5 -f avfoundation -i "0" -t 1 capture.jpg
+
+Andrew Johnson
+11:57
+ffmpeg -ss 0.5 -f avfoundation -framerate 30 -i "0" -t 1 capture.jpg
+12:08
+0gn/T/pip-ephem-wheel-cache-bsldv4ea/wheels/6b/8f/fa/9679e164ae1df75c417963e1c67980c99a91022557aa736aae
+Successfully built face_recognition_models
+Failed to build dlib
+ERROR: Could not build wheels for dlib, which is required to install pyproject.toml-based projects
+
+[notice] A new release of pip is available: 24.0 -> 25.3
+[notice] To update, run: pip install --upgrade pip
+(venv) stephan@MBP-von-Stephan 02-face-detection %
+
+Andrew Johnson
+12:09
+brew install cmake
+
+Andrew Johnson
+13:59
+https://docs.ultralytics.com/
+
+Andrew Johnson
+14:04
+https://docs.ultralytics.com/modes/train/
+14:35
+(venv) stephan@MBP-von-Stephan 03-yolo-part1 % python ./basic_yolo_detection.py
+
+A module that was compiled using NumPy 1.x cannot be run in
+NumPy 2.2.6 as it may crash. To support both 1.x and 2.x
+versions of NumPy, modules must be compiled with NumPy 2.0.
+Some module may need to rebuild instead e.g. with 'pybind11>=2.12'.
+
+If you are a user of the module, the easiest solution will be to
+downgrade to 'numpy<2' or try to upgrade the affected module.
+We expect that some modules will need time to support NumPy 2.
+
+Traceback (most recent call last):  File "/Users/stephan/Workspaces/python-computer-vision/03-yolo-part1/./basic_yolo_detection.py", line 9, in <module>
+    from ultralytics import YOLO
+  File "/Users/stephan/Workspaces/python-computer-vision/03-yolo-part1/venv/lib/python3.11/site-packages/ultralytics/__init__.py", line 13, in <module>
+    from ultralytics.utils import ASSETS, SETTINGS
+  File "/Users/stephan/Workspaces/python-computer-vision/03-yolo-part1/venv/lib/python3.11/site-packages/ultralytics/utils/__init__.py", line 25, in <module>
+    import torch
+  File "/Users/stephan/Workspaces/python-computer-vision/03-yolo-part1/venv/lib/python3.11/site-packages/torch/__init__.py", line 1477, in <module>
+    from .functional import *  # noqa: F403
+  File "/Users/stephan/Workspaces/python-computer-vision/03-yolo-part1/venv/lib/python3.11/site-packages/torch/functional.py", line 9, in <module>
+    import torch.nn.functional as F
+  File "/Users/stephan/Workspaces/python-computer-vision/03-yolo-part1/venv/lib/python3.11/site-packages/torch/nn/__init__.py", line 1, in <module>
+    from .modules import *  # noqa: F403
+  File "/Users/stephan/Workspaces/python-computer-vision/03-yolo-part1/venv/lib/python3.11/site-packages/torch/nn/modules/__init__.py", line 35, in <module>
+    from .transformer import TransformerEncoder, TransformerDecoder, \
+  File "/Users/stephan/Workspaces/python-computer-vision/03-yolo-part1/venv/lib/python3.11/site-packages/torch/nn/modules/transformer.py", line 20, in <module>
+    device: torch.device = torch.device(torch._C._get_default_device()),  # torch.device('cpu'),
+/Users/stephan/Workspaces/python-computer-vision/03-yolo-part1/venv/lib/python3.11/site-packages/torch/nn/modules/transformer.py:20: UserWarning: Failed to initialize NumPy: _ARRAY_API not found (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:84.)
+  device: torch.device = torch.device(torch._C._get_default_device()),  # torch.device('cpu'),
+=== YOLO Object Detection Demo ===
+YOLO model loaded successfully: yolov8n.pt
+1. Using existing test scene...
+   Found yolo_test_scene.jpeg
+2. Demonstrating confidence thresholds...
+=== Confidence Threshold Demo ===
+YOLO model loaded successfully: yolov8n.pt
+Loaded test image: yolo_test_scene.jpeg
+
+Error during demo: Numpy is not available
+Make sure you have installed the required dependencies:
+pip install ultralytics torch torchvision
+(venv) stephan@MBP-von-Stephan 03-yolo-part1 % which python
+/Users/stephan/Workspaces/python-computer-vision/03-yolo-part1/venv/bin/python
+(venv) stephan@MBP-von-Stephan 03-yolo-part1 % pip install numpy
+Requirement already satisfied: numpy in ./venv/lib/python3.11/site-packages (2.2.6)
+
+[notice] A new release of pip is available: 24.0 -> 25.3
+[notice] To update, run: pip install --upgrade pip
+
+Andrew Johnson
+14:36
+pip install numpy<2
+14:37
+pip install numpy<2
+(venv) stephan@MBP-von-Stephan 03-yolo-part1 % pip install numpy<2
+zsh: no such file or directory: 2
+
+Andrew Johnson
+14:37
+pip install 'numpy<2'
+14:38
+venv) stephan@MBP-von-Stephan 03-yolo-part1 % pip install numpy<2pip install 'numpy<2'
+zsh: no such file or directory: 2pip
+
+Andrew Johnson
+14:39
+pip install --upgrade pip
+pip install 'numpy<2'
+
+Andrew Johnson
+14:44
+opencv-python>=4.9.0
+numpy<2
+matplotlib>=3.8.0
+ultralytics>=8.1.0
+torch>=2.1.0
+torchvision>=0.16.0
+Pillow>=10.0.0
+requests>=2.31.0
+
+Andrew Johnson
+14:50
+https://mail.google.com/chat/u/0/#chat/home
+
+Andrew Johnson
+15:00
+https://roboflow.com/
+
+vimarsh joshi
+15:06
+be back in 5 mins
+
+Andrew Johnson
+16:07
+https://pypi.org/project/djitellopy2/
+
+Andrew Johnson
+16:10
+https://pypi.org/project/djitellopy/
+
+Andrew Johnson
+16:19
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[codz]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+#  Usually these files are written by a python script from a template
+#  before PyInstaller builds the exe, so as to inject date/other infos into it.
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py.cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# Translations
+*.mo
+*.pot
+
+# Django stuff:
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Flask stuff:
+instance/
+.webassets-cache
+
+# Scrapy stuff:
+.scrapy
+
+# Sphinx documentation
+docs/_build/
+
+# PyBuilder
+.pybuilder/
+target/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+#   For a library or package, you might want to ignore these files since the code is
+#   intended to run in multiple environments; otherwise, check them in:
+# .python-version
+
+# pipenv
+#   According to pypa/pipenv#598, it is recommended to include Pipfile.lock in version control.
+#   However, in case of collaboration, if having platform-specific dependencies or dependencies
+#   having no cross-platform support, pipenv may install dependencies that don't work, or not
+#   install all needed dependencies.
+#Pipfile.lock
+
+# UV
+#   Similar to Pipfile.lock, it is generally recommended to include uv.lock in version control.
+#   This is especially recommended for binary packages to ensure reproducibility, and is more
+#   commonly ignored for libraries.
+#uv.lock
+
+# poetry
+#   Similar to Pipfile.lock, it is generally recommended to include poetry.lock in version control.
+#   This is especially recommended for binary packages to ensure reproducibility, and is more
+#   commonly ignored for libraries.
+#   https://python-poetry.org/docs/basic-usage/#commit-your-poetrylock-file-to-version-control
+#poetry.lock
+#poetry.toml
+
+# pdm
+#   Similar to Pipfile.lock, it is generally recommended to include pdm.lock in version control.
+#   pdm recommends including project-wide configuration in pdm.toml, but excluding .pdm-python.
+#   https://pdm-project.org/en/latest/usage/project/#working-with-version-control
+#pdm.lock
+#pdm.toml
+.pdm-python
+.pdm-build/
+
+# pixi
+#   Similar to Pipfile.lock, it is generally recommended to include pixi.lock in version control.
+#pixi.lock
+#   Pixi creates a virtual environment in the .pixi directory, just like venv module creates one
+#   in the .venv directory. It is recommended not to include this directory in version control.
+.pixi
+
+# PEP 582; used by e.g. github.com/David-OConnor/pyflow and github.com/pdm-project/pdm
+__pypackages__/
+
+# Celery stuff
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Environments
+.env
+.envrc
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# pytype static type analyzer
+.pytype/
+
+# Cython debug symbols
+cython_debug/
+
+# PyCharm
+#  JetBrains specific template is maintained in a separate JetBrains.gitignore that can
+#  be found at https://github.com/github/gitignore/blob/main/Global/JetBrains.gitignore
+#  and can be added to the global gitignore or merged into this file.  For a more nuclear
+#  option (not recommended) you can uncomment the following to ignore the entire idea folder.
+#.idea/
+
+# Abstra
+# Abstra is an AI-powered process automation framework.
+# Ignore directories containing user credentials, local state, and settings.
+# Learn more at https://abstra.io/docs
+.abstra/
+
+# Visual Studio Code
+#  Visual Studio Code specific template is maintained in a separate VisualStudioCode.gitig
+RobotX Drone Workshop, Phase 3, Day 15

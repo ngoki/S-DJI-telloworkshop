@@ -1,0 +1,18 @@
+{
+    "python.languageServer": "Pylance",
+    "python.defaultInterpreterPath": "python",
+    "python.analysis.typeCheckingMode": "basic",
+    "python.analysis.autoFormatStrings": true,
+    "python.analysis.autoSearchPaths": true,
+    "python.analysis.importFormat": "absolute",
+    "editor.autoIndent": "full",
+    "editor.formatOnPaste": true,
+    "editor.formatOnSave": true,
+    "python.analysis.extraPaths": [
+        "./venv/lib/python3.13/site-packages"
+    ],
+    "editor.defaultFormatter": "ms-python.python",
+    "[ignore]": {
+        "editor.defaultFormatter": "foxundermoon.shell-format"
+    },
+}
